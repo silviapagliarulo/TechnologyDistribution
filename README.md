@@ -7,7 +7,7 @@ Silvia Pagliarulo — Master Thesis Project Draft, September 2026
 ## Overview
 
 Estimates the dynamic effect of breakthrough technologies on the U.S. labor
-share (1987–2025), asking: **who captures the gains from innovation — capital
+share (1947–2025), asking: **who captures the gains from innovation — capital
 or labor?** Two stages:
 
 1. **Descriptive** — co-movement between the labor share and radical technology adoption;
